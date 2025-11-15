@@ -10,7 +10,7 @@ The study forms part of the Syracuse University - iSchool OPT Research Program (
 
 ## Repository Structure
 ```
-project_root/
+project_root_folder/
 ├── prompts/
 │   └── prompts.csv
 │   └── Phase 1 - Design.doc
@@ -44,10 +44,8 @@ project_root/
 │   ├── Sentiment Shift Analysis.png
 │ 
 ├── REPORT.md
-├── README.md
-└── ipl_2022_cricket_match_dataset.csv
+└── README.md
 ```
-
 ---
 
 ## How to Reproduce the Experiment
